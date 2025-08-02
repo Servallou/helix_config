@@ -1,0 +1,14 @@
+# Theme
+
+theme = "gruvbox"
+
+# Mapping custom
+
+[keys.normal]
+C-s = ":write"
+C-o = ":open ~/.config/helix/config.toml"
+C-x = ":quit"
+
+[keys.insert]
+C-s = ":write"
+C-x = ":quit"
